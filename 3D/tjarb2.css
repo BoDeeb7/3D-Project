@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: rgba(255, 192, 203, 0.37);
+}
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+.zero {
+    position: absolute;
+    left: 500px;
+    top: 150px;
+}
+
+.one {
+    width: 400px;
+    height: 400px;
+    position: absolute;
+    left: 35%;
+    top: 25%;
+    border: #1358fe 4px;
+    border-style: solid double;
+    border-radius: 50%;
+    margin: -35px;
+    border-image:
+         linear-gradient(
+             red,
+             rgb(107, 5, 94),
+             yellow) 1;
+    box-shadow: 0 0 300px rgb(228, 11, 40),
+                0 0 300px blue;
+    animation: one 7s linear infinite;
+}
+
+@keyframes one {
+    100% {
+        border-image:
+        linear-gradient(
+            360deg,
+            purple,
+            pink,
+            blue) 1;
+    }
+}
+
+@keyframes one {
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.two {
+    width: 290px;
+    height: 290px;
+    position: absolute;
+    left: 13.5%;
+    top: 13%;
+    border: olivedrab 4px;
+    border-style: dotted double;
+    border-radius: 50%;
+    box-shadow: 0 0 150px #325e29,
+                 0 0 150px rgb(33, 36, 33);
+    animation: two 4s linear infinite;
+}
+
+@keyframes two {
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(-360deg);
+    }
+}
+
+.three {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    left: 15%;
+    top: 14%;
+    border: rgb(9, 240, 190) 4px;
+    border-style: dotted double;
+    border-radius: 50%;
+    box-shadow: 0 0 105px #1358fe,
+                 0 0 120px rgb(70, 231, 70);
+    animation: three 5s linear infinite;
+}
+
+@keyframes three {
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.four {
+    width: 125px;
+    height: 125px;
+    position: absolute;
+    left: 17%;
+    top: 15%;
+    border: rgb(55, 240, 9) 4px;
+    border-style: solid hidden solid hidden;
+    border-radius: 50%;
+    box-shadow: 0 0 90px #046b1b,
+                 0 0 90px rgb(207, 18, 160);
+    animation: four 4s linear infinite;
+}
+
+@keyframes four {
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(-360deg);
+    }
+}
+
+.five {
+    width: 85px;
+    height: 81px;
+    position: absolute;
+    left: 17%;
+    top: 15%;
+    border: rgb(240, 178, 9) 4px;
+    border-style: solid;
+    border-radius: 50% 30px 50px 40px 60px;
+    box-shadow: 0 0 60px #fe9813,
+                 0 0 65px rgb(128, 126, 0);
+    animation: five 3s linear infinite;
+}
+
+@keyframes five {
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/*.six {
+    width: 77px;
+    height: 70px;
+    position: absolute;
+    left: 0%;
+    top: 0%;
+    border: rgb(196, 196, 17) 3px;
+    border-style: hidden;
+    border-radius: 50%;
+    box-shadow: 0 0 40px #7dfe13,
+                 0 0 45px rgb(128, 105, 0);
+    animation: six 2s linear infinite;
+}
+
+@keyframes six {
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(-360deg);
+    }
+}*/
+
+.seven {
+    width: 80px;
+    height: 75px;
+    position: absolute;
+    left: 0%;
+    top: 0%;
+    box-shadow: 0 0 20px #7dfe13,
+                 0 0 25px rgb(128, 105, 0);
+    animation: seven 5s linear infinite;
+}
+
+@keyframes seven {
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(-360deg);
+    }
+}
